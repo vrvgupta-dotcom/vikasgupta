@@ -6,7 +6,7 @@ writer, and author of the *AI Trilogy* and *AI and India Trilogy*.
 ## Structure
 
 ```
-index.html     Single-page site (hero, works, about, focus, speaking, contact)
+index.html     Single-page site (hero, works, about, focus, contact)
 styles.css     Styles
 script.js      Nav scroll state + scroll-in animations
 images/        Book cover art
