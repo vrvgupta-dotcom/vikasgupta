@@ -1,7 +1,7 @@
 # Vikas Gupta — Personal Site
 
 Static personal website for Vikas Gupta: policy commentator, AI governance
-writer, and author of the *AI Trilogy* and *AI and India Trilogy*.
+writer, and author of the *AI Trilogy* and *The India Vacuum*.
 
 ## Structure
 
@@ -33,7 +33,7 @@ Vercel, or any static host — just point it at the repository root.
 ## Content
 
 - **Contact**: `hello@vikasgupta.world` and LinkedIn are wired as real links.
-- **The AI Trilogy** and **The AI and India Trilogy** link out to
+- **The AI Trilogy** and **The India Vacuum** link out to
   `aitrilogy.vikasgupta.world` and `aiimpact.vikasgupta.world`.
 - **Speaking & Media** section ships with placeholder cards; replace them
   with real talks, articles, and press mentions as they come in.
