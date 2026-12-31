@@ -34,6 +34,6 @@ Vercel, or any static host — just point it at the repository root.
 
 - **Contact**: `hello@vikasgupta.world` and LinkedIn are wired as real links.
 - **The AI Trilogy** and **The India Vacuum** link out to
-  `aitrilogy.vikasgupta.world` and `aiimpact.vikasgupta.world`.
+  `aitrilogy.vikasgupta.world` and `indiavacuum.vikasgupta.world`.
 - **Speaking & Media** section ships with placeholder cards; replace them
   with real talks, articles, and press mentions as they come in.
